@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="90 470 320 320" role="img" aria-labelledby="title desc">
+<title id="title">Referia email icon</title>
+<desc id="desc">The Referia navy r motif with a teal folded corner and a teal-and-slate email envelope.</desc>
+  <!-- Referia r monogram and folded corner -->
+  <path fill="#084C80" d="M137 498 H194 Q203 498 203 507 V536 C234 504 265 490 308 490 C357 490 381 507 381 549 V624 H309 V562 H278 C226 562 192 587 192 641 V765 H138 C122 765 113 756 113 741 V523 C113 509 122 498 137 498 Z"/>
+  <path fill="#04A89B" d="M309 562 H316 L381 624 H323 Q309 624 309 609 Z"/>
+  <!-- Slate envelope body, rounded on bottom corners -->
+  <path fill="#A5B6C5" d="M218 663 L279 706 Q291 714 303 706 L369 663 V741 Q369 763 347 763 H240 Q218 763 218 741 Z"/>
+  <!-- Email envelope flap / inward V -->
+  <path fill="#04AFA4" d="M232 638 H355 Q368 638 370 648 Q370 651 364 656 L306 695 Q291 707 277 695 L218 657 Q210 652 213 646 Q217 638 232 638 Z"/>
+</svg>

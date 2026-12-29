@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="90 470 320 320" role="img" aria-labelledby="title desc">
+<title id="title">referia icon</title>
+<desc id="desc">A stylized blue letter r, document and teal checkmark.</desc>
+
+  <!-- Abstract r: review sheet, folded page and checkmark -->
+  <path fill="#084C80" d="M137 498 H194 Q203 498 203 507 V536 C234 504 265 490 308 490 C357 490 381 507 381 549 V624 H309 V562 H278 C226 562 192 587 192 641 V765 H138 C122 765 113 756 113 741 V523 C113 509 122 498 137 498 Z"/>
+  <path fill="#04A89B" d="M309 562 H316 L381 624 H323 Q309 624 309 609 Z"/>
+  <path d="M230 620 H278 M230 661 H315 M230 702 H260" fill="none" stroke="#9BADBC" stroke-width="21" stroke-linecap="round"/>
+  <path d="M300 724 L325 749 L389 680" fill="none" stroke="#00AA9C" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>
