@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if page.noindex %}
+<meta name="robots" content="noindex">
+{%- endif %}
+<title>{{ page.title | escape }}</title>
+{%- if page.description %}
+<meta name="description" content="{{ page.description | escape }}">
+{%- endif %}
+<link rel="icon" href="/assets/referia-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><a href="/"><img src="/assets/referia-logo.svg" alt="Referia{% unless page.url == '/' %} home{% endunless %}" width="1060" height="320"></a></header>
+<main>
+{{ content }}
+</main>
+{%- if page.url == '/' %}
+<footer>Referia is developed by Neil Lawrence. <a href="/privacy/">Privacy policy</a></footer>
+{%- else %}
+<footer><a href="/">Referia</a></footer>
+{%- endif %}
+</body>
+</html>
