@@ -1,0 +1,21 @@
+title: Referia
+url: https://referia.io
+lang: en-GB
+theme: null
+
+markdown: kramdown
+kramdown:
+  # Keep quotes and apostrophes as typed.
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
