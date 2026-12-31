@@ -40,4 +40,4 @@ This website sets no cookies and has no analytics. It is hosted by GitHub Pages,
 
 ## Contact
 
-Ask a question by opening an [issue on GitHub](https://github.com/lawrennd/referia/issues). Issues are public, so please leave out personal information.
+Ask a question by opening an [issue on GitHub](https://github.com/lawrennd/referia/issues/new). Issues are public, so please leave out personal information.
